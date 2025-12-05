@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: b7f216a35d3fc0340aafc856e3d8ee07
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7583363187289540837
+    second: Artboard 14@2x_0
+  - first:
+      213: 3723967245497743030
+    second: Artboard 14@2x_1
+  - first:
+      213: 9091162820876436310
+    second: Artboard 14@2x_2
+  - first:
+      213: -5795372720369921871
+    second: Artboard 14@2x_3
+  - first:
+      213: -2462665751299103999
+    second: Artboard 14@2x_4
+  - first:
+      213: -4086985609981782945
+    second: Artboard 14@2x_5
+  - first:
+      213: -6849559066599175361
+    second: Artboard 14@2x_6
+  - first:
+      213: -1781640376212957610
+    second: Artboard 14@2x_7
+  - first:
+      213: 1297998444908618745
+    second: Artboard 14@2x_8
+  - first:
+      213: 1613502682818011539
+    second: Artboard 14@2x_9
+  - first:
+      213: -1589555263782335623
+    second: Artboard 14@2x_10
+  - first:
+      213: -5287087288798796643
+    second: Artboard 14@2x_11
+  - first:
+      213: 2766025036147703428
+    second: Artboard 14@2x_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Artboard 14@2x_0
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 4222
+        width: 284
+        height: 297
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e8ca25f3a48d3960800000000000000
+      internalID: 7583363187289540837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artboard 14@2x_1
+      rect:
+        serializedVersion: 2
+        x: 2466
+        y: 4172
+        width: 451
+        height: 388
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b63517ba703ea330800000000000000
+      internalID: 3723967245497743030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artboard 14@2x_2
+      rect:
+        serializedVersion: 2
+        x: 2993
+        y: 4169
+        width: 451
+        height: 388
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65304952b6c4a2e70800000000000000
+      internalID: 9091162820876436310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artboard 14@2x_3
+      rect:
+        serializedVersion: 2
+        x: 4391
+        y: 4090
+        width: 1145
+        height: 378
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b09c5d4733b29fa0800000000000000
+      internalID: -5795372720369921871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artboard 14@2x_4
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 3156
+        width: 1792
+        height: 874
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103eb450c8ad2ddd0800000000000000
+      internalID: -2462665751299103999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artboard 14@2x_5
+      rect:
+        serializedVersion: 2
+        x: 2084
+        y: 3793
+        width: 653
+        height: 293
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5417e2dd3c1847c0800000000000000
+      internalID: -4086985609981782945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artboard 14@2x_6
+      rect:
+        serializedVersion: 2
+        x: 2781
+        y: 3793
+        width: 653
+        height: 293
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3bcc47c15a71f0a0800000000000000
+      internalID: -6849559066599175361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artboard 14@2x_7
+      rect:
+        serializedVersion: 2
+        x: 4422
+        y: 3620
+        width: 309
+        height: 378
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656555274875647e0800000000000000
+      internalID: -1781640376212957610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artboard 14@2x_8
+      rect:
+        serializedVersion: 2
+        x: 4813
+        y: 3620
+        width: 310
+        height: 378
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f3a9c365ba630210800000000000000
+      internalID: 1297998444908618745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artboard 14@2x_9
+      rect:
+        serializedVersion: 2
+        x: 5192
+        y: 3620
+        width: 309
+        height: 378
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391e18d2420546610800000000000000
+      internalID: 1613502682818011539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artboard 14@2x_10
+      rect:
+        serializedVersion: 2
+        x: 2075
+        y: 3437
+        width: 2091
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97bc66fc8e3c0f9e0800000000000000
+      internalID: -1589555263782335623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artboard 14@2x_11
+      rect:
+        serializedVersion: 2
+        x: 2090
+        y: 3061
+        width: 1051
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d942aae7f1e70a6b0800000000000000
+      internalID: -5287087288798796643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artboard 14@2x_12
+      rect:
+        serializedVersion: 2
+        x: 3229
+        y: 3084
+        width: 657
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ebb678d15e26620800000000000000
+      internalID: 2766025036147703428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artboard 14@2x_13
+      rect:
+        serializedVersion: 2
+        x: 2094
+        y: 2834
+        width: 1031
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e900566568cc4994c93e15d1fb0c3a45
+      internalID: -327773229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artboard 14@2x_14
+      rect:
+        serializedVersion: 2
+        x: 3958
+        y: 248
+        width: 2117
+        height: 2757
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84ac8ea6ae9e1674e8cc5afa8c0ebd29
+      internalID: 1457377804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artboard 14@2x_15
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 1339
+        width: 1026
+        height: 852
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ce8eeb0a8eff2644b27c739fad7c1eb
+      internalID: 561480780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artboard 14@2x_16
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 267
+        width: 2120
+        height: 1981
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df76eb2c18167b24182bd6bac493d872
+      internalID: 1706890473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Artboard 14@2x_17
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 875
+        width: 896
+        height: 420
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 706b3b628542b7c4faad87408795d164
+      internalID: 1111691920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d5072f0f9f72a1a4096cabd7ee309c01
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Artboard 14@2x_0: 7583363187289540837
+      Artboard 14@2x_1: 3723967245497743030
+      Artboard 14@2x_10: -1589555263782335623
+      Artboard 14@2x_11: -5287087288798796643
+      Artboard 14@2x_12: 2766025036147703428
+      Artboard 14@2x_13: -327773229
+      Artboard 14@2x_14: 1457377804
+      Artboard 14@2x_15: 561480780
+      Artboard 14@2x_16: 1706890473
+      Artboard 14@2x_17: 1111691920
+      Artboard 14@2x_2: 9091162820876436310
+      Artboard 14@2x_3: -5795372720369921871
+      Artboard 14@2x_4: -2462665751299103999
+      Artboard 14@2x_5: -4086985609981782945
+      Artboard 14@2x_6: -6849559066599175361
+      Artboard 14@2x_7: -1781640376212957610
+      Artboard 14@2x_8: 1297998444908618745
+      Artboard 14@2x_9: 1613502682818011539
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
